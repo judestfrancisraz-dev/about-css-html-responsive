@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header class="header">
+  <div class="logo">Learn<span>.</span></div>
+
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="html.html">Html</a>
+    <a href="css.html">Css</a>
+    <a href="responsive.html">Responsive</a>
+  </nav>
+
+  <details>
+    <summary>Pages</summary>
+    <div class="navs">
+      <a href="index.html">Home</a>
+    <a href="html.html">Html</a>
+    <a href="css.html">Css</a>
+    <a href="responsive.html">Responsive</a>
+    </div>
+  </details>
+</header>
+
+    <section class="hero">
+        <div class="card">
+            <h1>Learn About <span>CSS</span></h1>
+            <p>kinds of css, general knowladge, using basics.</p>
+        </div>
+    </section>
+
+    
+    <section class="sec1">
+        <div class="gridcontainer">
+
+            <div class="box1">
+            <h2>INLINE, INTERNAL, EXTERNAL CSS</h2>
+            <p>css-ის გამოყენება სამი სახით არის შესაძლებელია: INTERNAL, INLINE, EXTERNAL.
+                ყველაზე ხშირად ვიყენებთ external css-ს. ამის საშუალებით შგვიძლია css რომელიც 
+                სულ სხვა ფაილშია მოქცეული დავლინკოთ html ფაილში link თეგის საშუალებით.
+                inline css-ის გამოყენებისას html-ში ინლაინად ნებისმიერი ელემნტის გასტილვა
+                შეგვიაძლია style თეგსის დახმარებით.
+                internal-ის დროს კი style ტთეგს ვწერთ head-ში და ვხმარობთ როგორც external css
+                ოღონდ html-ში
+            </p>
+        </div>
+            <div class="box">
+                <div class="text">
+                    <h2>რა არის CSS?</h2>
+                    <p>css - cascading style sheets.
+                        გამოიყენება html ფაილის ვიზუალის გასასტილად. მისი საშუალებით შეგვიძლია
+                        განვსაზღვროთ ნებისმიერი html ელმენტის სიგრძე, სიგანე, ფონის ფერი, მდებარეობა და სხვა.
+                    </p>
+                </div>
+        </div>
+        <div class="box">
+            <h2>CSS სელექტორები</h2>
+            <p>elemnt სელექტორის გამოყენებისას ვსტილავთ თივითონ html თეგს. უმარტივესი ფორმაა css-ის გამოყენების.
+            class სელექტორს css-ში გამოვსახავთ წერტილით (.) გამოიყენება მაშინ 
+        როდესაც რამდენიმე ელემენტის ერთად გასტივა გვინდა. 
+        id სელექტორის გამოყენებისას css-ში ვიყენებთ ჰეშთეგის სიმბოლოს (#) ეკუთნის მხოლოდ 
+        ერთ ელემენტს. inline სელექტორის გამოყენებისას პირდაპირ ვწერთ style=""-ს და ვსტილავთ ელემნტს 
+        ინლაინად.
+    </p>
+        </div>
+        <div class="box">
+           <h2>DISPLAY: FLEX</h2> 
+           <p>displa: flex;-ს ვიყენებთ მაშინ როდესაც გვინდა ელემენტების ორგანიზებულად 
+        განლაგება. აქვს შსაბამისი მნიშველობებიც რომლებითაც შგვიძლია განვსაზღვროთ რომელ მხარეს დადგეს 
+    ელემნტი და როგორი სახით. </p>
+        </div>
+        <div class="box">
+            <h2>scss</h2>
+          <p>scss არის css-ის გაფართოება. უფრო მარტივია გამოსაყნებლად. მისი გამოყენებისთის 
+        აუცილებელია live Sass compiler გადმოვიწეროთ დავაჭიროთ live sass-ს და html ფაილში 
+    დავლინკოთ მხოლოდ css. scss-ში შგვიძ₾ია ელემენტების მშობელ ელემენტებში გასტილვა და ასევე ფსევდო კლასების 
+გამოყენება '&' სიმბოლოთი.</p>
+        </div>
+        </div>
+    </section>
+
+   <section class="features">
+  <a href="./html.html">
+    <div class="card">
+    <h3>HTML Structure</h3>
+    <p>Semantic tags, accessibility, layout basics.</p>
+  </div>
+  </a>
+
+  <a href="./css.html">
+    <div class="card">
+    <h3>CSS Mastery</h3>
+    <p>Flexbox, Grid, animations, pseudo-elements.</p>
+  </div>
+  </a>
+
+ <a href="./responsive.html">
+     <div class="card">
+    <h3>Responsive</h3>
+    <p>Mobile-first, real-world layouts.</p>
+  </div>
+ </a>
+</section>
+
+    <footer class="footer">
+  © 2026 Learn HTML & CSS
+</footer>    
+</body>
+</html>

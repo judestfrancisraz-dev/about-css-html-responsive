@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+     <header class="header">
+  <div class="logo">Learn<span>.</span></div>
+
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="html.html">Html</a>
+    <a href="css.html">Css</a>
+    <a href="responsive.html">Responsive</a>
+  </nav>
+
+  <details>
+    <summary>Pages</summary>
+    <div class="navs">
+      <a href="index.html">Home</a>
+    <a href="html.html">Html</a>
+    <a href="css.html">Css</a>
+    <a href="responsive.html">Responsive</a>
+    </div>
+  </details>
+</header>
+
+     <section class="hero">
+        <div class="card">
+            <h1>Learn About <span>responsive</span></h1>
+            <p>generale knowlagde and usage.</p>
+        </div>
+    </section>
+
+
+
+   
+    <section class="sec1">
+        <div class="gridcontainer">
+            <div class="box">
+                <div class="text">
+                    <h2>Media Query</h2>
+                    <p>ელემენტი რომელიც გვჭირდება რესპონსიული დიზაინის შსაქმენლად <br>
+                    ჩვენი ვებსაიტისთის არის media query. ის განსაზღვრავს სტილს 'ეკრანის' ზომის <br>
+                მიხედვით. გამოგვაქვს css-ში @ - ამ სიმბოლოთი.</p>
+                </div>
+        </div>
+        <div class="box">
+            <h2>max/min-width & max/min-height</h2>
+            <p>
+                მაქსიმალური, მინიმარული სიმაღლე ეკრანის სიგანისა და სიმაღლის. ის გვეხმარება <br>
+                შვცვალოთ შსაბამისად ელემენტი საჭირო ზომისას. მაგალითად დაპატარავდეს ზომაში ქარდი
+                768px-ის სიგანეზე. ამ შმთხვევაში გამოვიყენებთ : @media screen and (max-width: 768px).
+                </p>
+        </div>
+        <div class="box">
+            <h2>display: grid-ში რესპონსივი</h2>
+           <p>
+            display: grid-ში გვაქვს ატრიბუტი auto-fit რომელიც შგვიძლია grid-template-columns-ის გამოყენებისას
+            გამოვსახოთ და გულისხმობს იმას რომ განალაგსო ობიექტები იქამდე სადამდეც დაეტევა ხოლო ეკრანის ზომის
+            ცვლილების დროს შიცვალოს ადგილები და დალაგდეს შესაბამისად და არ დალაგდეს უშნოდ.
+           </p>
+        </div>
+        </div>
+    </section>
+
+   <section class="features">
+  <a href="./html.html">
+    <div class="card">
+    <h3>HTML Structure</h3>
+    <p>Semantic tags, accessibility, layout basics.</p>
+  </div>
+  </a>
+
+  <a href="./css.html">
+    <div class="card">
+    <h3>CSS Mastery</h3>
+    <p>Flexbox, Grid, animations, pseudo-elements.</p>
+  </div>
+  </a>
+
+ <a href="./responsive.html">
+     <div class="card">
+    <h3>Responsive</h3>
+    <p>Mobile-first, real-world layouts.</p>
+  </div>
+ </a>
+</section>
+
+
+    <footer class="footer">
+  © 2026 Learn HTML & CSS
+</footer>
+</body>
+</html>
